@@ -567,7 +567,7 @@ const MLRecorder = () => {
         {/* Header */}
         <div className="text-center mb-12">
           <h1 className="text-5xl font-bold text-gray-900 mb-6">
-            TrueScope - ML-Powered Truth Analyzer
+            ClearSight AI - ML-Powered Truth Analyzer
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
             Advanced AI analysis using Machine Learning for voice, facial, and text analysis with real-time truth detection.

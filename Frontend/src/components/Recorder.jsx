@@ -526,7 +526,7 @@ const UnifiedMediaRecorder = () => {
         {/* Header */}
         <div className="text-center mb-12">
           <h1 className="text-5xl font-bold text-gray-900 mb-6">
-            TrueScope - AI Truth Analyzer
+            ClearSight AI - Truth Analyzer
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
             Record screen, camera, and voice with real-time speech-to-text
