@@ -1,3 +1,4 @@
+# Honest AI
 Honest AI - All-in-One Media Recorder
 A comprehensive full-stack application that provides unified media recording capabilities including screen recording, camera recording, voice recording, and real-time speech-to-text transcription with cloud storage integration.
 
