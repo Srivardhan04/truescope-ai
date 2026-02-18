@@ -2,7 +2,7 @@
 Honest AI - All-in-One Media Recorder
 A comprehensive full-stack application that provides unified media recording capabilities including screen recording, camera recording, voice recording, and real-time speech-to-text transcription with cloud storage integration.
 
-🚀 Features
+## Features
 Core Recording Capabilities
 Screen Recording: Capture your entire screen or specific applications
 Camera Recording: Record from webcam with audio
@@ -21,7 +21,7 @@ Copy transcript to clipboard
 Download transcript as text file
 Reset and manage transcriptions
 Support for continuous speech recognition
-🛠 Tech Stack
+## Tech Stack
 Frontend
 React 19.1.1 - Modern React with latest features
 Vite - Fast build tool and development server
@@ -42,7 +42,7 @@ react-speech-recognition - Speech-to-text capabilities
 @react-oauth/google - Google OAuth integration
 react-google-drive-picker - Google Drive integration
 jwt-decode - JWT token handling
-📁 Project Structure
+## Project Structure
 honest-ai/
 ├── Frontend/                    # React frontend application
 │   ├── src/
@@ -80,7 +80,7 @@ honest-ai/
 │   └── package.json             # Backend dependencies
 │
 └── README.md                    # Project documentation
-🚀 Getting Started
+## Getting Started
 Prerequisites
 Node.js (v16 or higher)
 npm or yarn
@@ -163,7 +163,7 @@ The frontend will run on http://localhost:5173
 
 Access the Application Open your browser and navigate to http://localhost:5173
 
-📖 Usage Guide
+# Usage Guide
 Basic Recording Workflow
 Navigate to the Application
 
@@ -228,7 +228,7 @@ Media Format Support
 Video: WebM with VP9 codec
 Audio: WebM audio format
 Screen: WebM with VP9 codec
-🚨 Troubleshooting
+# Troubleshooting
 Common Issues
 Speech Recognition Not Working
 
@@ -261,7 +261,7 @@ Browser Performance
 Close unnecessary tabs during recording
 Ensure sufficient system resources
 Use hardware acceleration when available
-🤝 Contributing
+# Contributing
 Fork the repository
 Create a feature branch (git checkout -b feature/amazing-feature)
 Commit your changes (git commit -m 'Add amazing feature')
@@ -273,16 +273,16 @@ Add appropriate error handling
 Include comments for complex logic
 Test thoroughly across different browsers
 Update documentation as needed
-📄 License
+# License
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-🙏 Acknowledgments
+# Acknowledgments
 Web Speech API for speech recognition capabilities
 MediaRecorder API for recording functionality
 Cloudinary for cloud storage solutions
 React Community for excellent libraries and tools
 Tailwind CSS for the utility-first CSS framework
-📞 Support
+# Support
 For support, please open an issue in the GitHub repository or contact the development team.
 
 Built with ❤️ using React, Node.js, and modern web technologies
